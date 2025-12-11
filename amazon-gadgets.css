@@ -1,0 +1,45 @@
+.post-body .amazon-gadgets-article h2 {
+  color: #ff6b35 !important;
+  border-bottom: 2px solid #ff8c42 !important;
+  padding-bottom: 6px !important;
+  margin: 30px 0 18px 0 !important;
+  font-weight: bold !important;
+}
+
+.post-body .amazon-gadgets-article .intro {
+  background-color: #fff8f0 !important;
+  border-left: 4px solid #ff8c42 !important;
+  padding: 18px !important;
+  margin: 24px 0 !important;
+  font-size: 1.05em !important;
+  color: #333 !important;
+  border-radius: 0 6px 6px 0 !important;
+}
+
+.post-body .amazon-gadgets-article .affiliate-disclosure {
+  background: #fdf7f2 !important;
+  padding: 16px !important;
+  border-left: 4px solid #ff8c42 !important;
+  font-style: italic !important;
+  color: #555 !important;
+  border-radius: 0 8px 8px 0 !important;
+  margin: 28px 0 !important;
+}
+
+.post-body .amazon-gadgets-article .cta-button {
+  display: inline-block !important;
+  background: linear-gradient(135deg, #ff8c42, #ff6b35) !important;
+  color: white !important;
+  text-decoration: none !important;
+  padding: 10px 24px !important;
+  border-radius: 30px !important;
+  font-weight: bold !important;
+  margin: 16px 0 !important;
+  box-shadow: 0 2px 6px rgba(255, 107, 53, 0.25) !important;
+  transition: transform 0.2s, box-shadow 0.2s !important;
+}
+
+.post-body .amazon-gadgets-article .cta-button:hover {
+  transform: translateY(-2px) !important;
+  box-shadow: 0 4px 10px rgba(255, 107, 53, 0.35) !important;
+}
